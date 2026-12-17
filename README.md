@@ -13,5 +13,8 @@ Students often lose track of lecture slides, summaries, and revision notes scatt
 - Undergraduate students
 - Teaching assistants and course instructors
 
-## Benefits
-<!-- To be added by teammate -->
+## Benefits 
+- Centralized Access : Students can instantly find and download verified lecture slides and summaries from any device without scrolling through        scattered chat messages.
+- Reduced Repetitive Workload : Instructors & teaching assistants save time by uploading updates once instead of repeatedly resending files.    
+- Version Clarity & Accuracy :  Standardized naming and simple changelogs ensure everyone always studies from the latest, most accurate version of       course materials.
+ 
